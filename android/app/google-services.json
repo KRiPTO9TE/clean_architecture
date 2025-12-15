@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947988744756",
+    "project_id": "clean-architecture-e05b2",
+    "storage_bucket": "clean-architecture-e05b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947988744756:android:aaecfd476c1594b79b1861",
+        "android_client_info": {
+          "package_name": "com.example.clean_architecture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhq5sk7XeheWJsdmfAMax5pPA27CldeKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
